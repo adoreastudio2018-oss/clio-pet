@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 펫 오버레이 뷰 계층.
+     창 크기 = 펫 크기 + 사방 18dp 여백(PetService.MARGIN_DP와 일치시킬 것).
+     여백 안에서 idle 애니메이션이 움직이므로 창 가장자리에서 잘리지 않는다.
+     - petBob: 둥실거림(translationY) + 살랑거림(rotation)
+     - petJump: 가끔 하는 점프/갸웃 (one-shot)
+     - petImage: 숨쉬기(scale) -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/petRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:padding="18dp">
+
+    <FrameLayout
+        android:id="@+id/petBob"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipChildren="false">
+
+        <FrameLayout
+            android:id="@+id/petJump"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipChildren="false">
+
+            <ImageView
+                android:id="@+id/petImage"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="fitCenter"
+                android:src="@drawable/pet_char_3d_avatar" />
+        </FrameLayout>
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/heart1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:text="❤"
+        android:textColor="#FF4D7E"
+        android:textSize="30sp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/heart2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|start"
+        android:layout_marginStart="30dp"
+        android:text="❤"
+        android:textColor="#FF7AA5"
+        android:textSize="22sp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/heart3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="30dp"
+        android:text="❤"
+        android:textColor="#FF2E63"
+        android:textSize="26sp"
+        android:visibility="gone" />
+</FrameLayout>

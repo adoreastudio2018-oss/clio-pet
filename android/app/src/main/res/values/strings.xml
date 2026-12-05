@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">클리오 펫</string>
+    <string name="notif_channel_name">클리오 펫 상주</string>
+    <string name="notif_title">클리오 펫</string>
+    <string name="notif_text">클리오 펫이 함께 있어요</string>
+    <string name="notif_pause">일시정지</string>
+    <string name="notif_resume">다시 보이기</string>
+</resources>

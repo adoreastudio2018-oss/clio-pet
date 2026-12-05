@@ -1,0 +1,26 @@
+# Android / Gradle
+.gradle/
+build/
+*/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Native build output — build libclio_llama.so yourself (see README)
+*.so
+*.apk
+*.aab
+*.aar
+
+# Local models and secrets
+*.gguf
+*.bin
+*.keystore
+*.jks
+keystore.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store
